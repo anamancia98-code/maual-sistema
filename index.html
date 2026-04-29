@@ -2,192 +2,203 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Manual Técnico - Tally Prime</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<title>Manual de Usuario - Tally Prime</title>
+
 <style>
-body{
-    margin:0;
-    font-family:'Poppins',sans-serif;
-    background:#eef3f9;
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial;
+    background: #eef1f5;
 }
 
-header{
-    background:linear-gradient(90deg,#0f2027,#203a43,#2c5364);
-    color:white;
-    text-align:center;
-    padding:40px 20px;
-}
-header h1{
-    margin:0;
-    font-size:30px;
-}
-header h2{
-    margin:10px 0 0;
-    font-weight:300;
+/* HEADER */
+.header {
+    background: #1f2d3d;
+    color: white;
+    padding: 20px;
+    text-align: center;
 }
 
-.container{
-    display:flex;
+.header img {
+    width: 120px;
 }
 
-nav{
-    width:260px;
-    background:linear-gradient(180deg,#1e3c72,#2a5298);
-    padding:20px;
-    position:sticky;
-    top:0;
-    height:100vh;
+.header h1 {
+    margin-top: 10px;
+    font-size: 26px;
+    font-weight: 500;
 }
 
-nav a{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    background:linear-gradient(90deg,#4facfe,#00f2fe);
-    color:white;
-    text-decoration:none;
-    padding:12px;
-    border-radius:12px;
-    margin-bottom:12px;
-    font-size:14px;
-    transition:0.3s;
+/* MENU */
+.menu {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 240px;
+    height: 100%;
+    background: #2c3e50;
+    padding-top: 140px;
 }
 
-nav a:nth-child(2){background:linear-gradient(90deg,#43e97b,#38f9d7);} 
-nav a:nth-child(3){background:linear-gradient(90deg,#667eea,#764ba2);} 
-nav a:nth-child(4){background:linear-gradient(90deg,#f7971e,#ffd200);} 
-nav a:nth-child(5){background:linear-gradient(90deg,#f953c6,#b91d73);} 
-nav a:nth-child(6){background:linear-gradient(90deg,#36d1dc,#5b86e5);} 
-nav a:nth-child(7){background:linear-gradient(90deg,#11998e,#38ef7d);} 
-nav a:nth-child(8){background:linear-gradient(90deg,#396afc,#2948ff);} 
-
-nav a:hover{
-    transform:scale(1.05);
+.menu a {
+    display: block;
+    margin: 8px 12px;
+    padding: 12px;
+    color: #ecf0f1;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
 }
 
-main{
-    flex:1;
-    padding:30px;
+.menu a:hover {
+    background: #34495e;
 }
 
-section{
-    background:white;
-    border-radius:15px;
-    padding:20px;
-    margin-bottom:25px;
-    box-shadow:0 6px 20px rgba(0,0,0,0.1);
-    opacity:0;
-    transform:translateY(30px);
-    animation:fadeIn 0.8s forwards;
+/* CONTENIDO */
+.content {
+    margin-left: 260px;
+    padding: 25px;
 }
 
-section:nth-child(2){animation-delay:0.2s}
-section:nth-child(3){animation-delay:0.4s}
-section:nth-child(4){animation-delay:0.6s}
-section:nth-child(5){animation-delay:0.8s}
-section:nth-child(6){animation-delay:1s}
-section:nth-child(7){animation-delay:1.2s}
-section:nth-child(8){animation-delay:1.4s}
+/* TARJETAS */
+.section {
+    background: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.6s forwards;
+}
 
-@keyframes fadeIn{
-    to{
-        opacity:1;
-        transform:translateY(0);
+.section h2 {
+    color: #2c3e50;
+}
+
+/* IMÁGENES GRANDES */
+.section img {
+    width: 100%;
+    max-width: 750px;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: block;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
-
-img{
-    width:100%;
-    max-width:600px;
-    border-radius:12px;
-    margin-top:10px;
-    transition:0.3s;
-    box-shadow:0 4px 10px rgba(0,0,0,0.2);
-}
-
-img:hover{
-    transform:scale(1.05);
-}
-
 </style>
 </head>
+
 <body>
 
-<header>
-<h1>Manual Técnico</h1>
-<h2>Para el uso de Tally Prime</h2>
-</header>
+<!-- MENU -->
+<div class="menu">
+    <a href="#menu">1. Menú Principal</a>
+    <a href="#empresa">2. Crear Empresa</a>
+    <a href="#ventas">3. Ventas</a>
+    <a href="#compras">4. Compras</a>
+    <a href="#reportes">5. Reportes</a>
+    <a href="#salir">6. Salir</a>
+</div>
 
-<div class="container">
+<div class="content">
 
-<nav>
-<a href="#instalacion">📥 Instalación</a>
-<a href="#configuracion">⚙️ Configuración</a>
-<a href="#interfaz">🖥️ Interfaz</a>
-<a href="#masters">📊 Masters</a>
-<a href="#transacciones">💰 Transacciones</a>
-<a href="#reportes">📈 Reportes</a>
-<a href="#seguridad">🔐 Seguridad</a>
-<a href="#backup">💾 Backup</a>
-</nav>
+    <!-- HEADER -->
+    <div class="header">
+        <img src="img/logo.png">
+        <h1>Manual de Usuario para el uso de Tally Prime</h1>
+    </div>
 
-<main>
+    <!-- SECCIONES -->
 
-<section id="instalacion">
-<h2>1. Instalación</h2>
-<p>Proceso de instalación del sistema desde el archivo ejecutable hasta completar correctamente la instalación.</p>
-<img src="img/proceso de instalacion.png">
-<img src="img/Pantalla final de instalación completada.png">
-</section>
+    <div class="section" id="menu">
+        <h2>Menú Principal</h2>
+        <img src="img/Menú principal.png">
+        <p>
+            Al ingresar al sistema, se muestra el menú principal conocido como Gateway of Tally. 
+            Desde esta pantalla el usuario puede acceder a todas las funciones disponibles del sistema.
+        </p>
+        <p>
+            Aquí se encuentran opciones como la creación de empresas, registro de transacciones 
+            y consulta de reportes, siendo el punto de inicio para trabajar en el sistema.
+        </p>
+    </div>
 
-<section id="configuracion">
-<h2>2. Configuración Inicial</h2>
-<p>Creación de la empresa y configuración básica del entorno de trabajo en el sistema.</p>
-<img src="img/Creación de una empresa.png">
-<img src="img/Pantalla de bienvenida.png">
-</section>
+    <div class="section" id="empresa">
+        <h2>Creación de Empresa</h2>
+        <img src="img/Creación de una empresa.png">
+        <img src="img/Formulario de creación de empresa.png">
+        <p>
+            Para comenzar a utilizar el sistema, es necesario crear una empresa. 
+            El usuario debe ingresar datos básicos como el nombre, dirección, 
+            moneda y período contable.
+        </p>
+        <p>
+            Una vez guardada la información, el sistema permitirá realizar 
+            operaciones contables dentro de la empresa creada.
+        </p>
+    </div>
 
-<section id="interfaz">
-<h2>3. Interfaz del Sistema</h2>
-<p>Visualización del menú principal del sistema (Gateway of Tally).</p>
-<img src="img/Menú principal.png">
-</section>
+    <div class="section" id="ventas">
+        <h2>Registro de Ventas</h2>
+        <img src="img/Pantalla de Sales Voucher.png">
+        <p>
+            En esta sección se registran las ventas realizadas a los clientes. 
+            El usuario debe ingresar a Vouchers y seleccionar la opción Sales.
+        </p>
+        <p>
+            Se ingresan datos como cliente, productos, cantidades y precios. 
+            El sistema calcula automáticamente el total de la transacción.
+        </p>
+    </div>
 
-<section id="masters">
-<h2>4. Creación de Datos (Masters)</h2>
-<p>Configuración de cuentas, módulos y estructura base del sistema.</p>
-<img src="img/creacion de cuentas1.png">
-<img src="img/creacion de cuentas2.png">
-<img src="img/creacion de modulos.png">
-</section>
+    <div class="section" id="compras">
+        <h2>Registro de Compras</h2>
+        <img src="img/Pantalla de Purchase Voucher.png">
+        <p>
+            Permite registrar las compras realizadas a proveedores. 
+            Se accede desde la opción Vouchers seleccionando Purchase.
+        </p>
+        <p>
+            Es necesario ingresar los datos del proveedor, productos y montos, 
+            lo que permite llevar un control adecuado de los gastos.
+        </p>
+    </div>
 
-<section id="transacciones">
-<h2>5. Registro de Transacciones</h2>
-<p>Ingreso de ventas y operaciones comerciales dentro del sistema.</p>
-<img src="img/registro de ventas.png">
-</section>
+    <div class="section" id="reportes">
+        <h2>Consulta de Reportes</h2>
+        <img src="img/balancegeneral.png">
+        <img src="img/Estadoderesultados.png">
+        <p>
+            El sistema permite consultar reportes financieros importantes 
+            para analizar la situación de la empresa.
+        </p>
+        <p>
+            El Balance General muestra activos, pasivos y capital, mientras 
+            que el Estado de Resultados indica los ingresos, gastos y la 
+            utilidad o pérdida obtenida.
+        </p>
+    </div>
 
-<section id="reportes">
-<h2>6. Reportes</h2>
-<p>Consulta de reportes financieros como balance general y estado de resultados.</p>
-<img src="img/balance general1.png">
-<img src="img/estados de resultado1.png">
-</section>
+    <div class="section" id="salir">
+        <h2>Salida del Sistema</h2>
+        <img src="img/opccionsalir.png">
+        <p>
+            Para salir del sistema, el usuario puede presionar la tecla ESC 
+            varias veces hasta encontrar la opción de salida.
+        </p>
+        <p>
+            También puede utilizar la opción Quit, asegurando que el sistema 
+            se cierre correctamente sin pérdida de información.
+        </p>
+    </div>
 
-<section id="seguridad">
-<h2>7. Seguridad</h2>
-<p>Creación de usuarios y control de acceso al sistema.</p>
-<img src="img/creacion de usuario1.png">
-</section>
-
-<section id="backup">
-<h2>8. Backup</h2>
-<p>Generación de copias de seguridad para proteger la información.</p>
-<img src="img/backup1.png">
-<img src="img/backup2.png">
-</section>
-
-</main>
 </div>
 
 </body>
