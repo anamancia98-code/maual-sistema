@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Manual Técnico - Tally Prime</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#eef3f9;
+}
+
+header{
+    background:linear-gradient(90deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+header h1{
+    margin:0;
+    font-size:30px;
+}
+header h2{
+    margin:10px 0 0;
+    font-weight:300;
+}
+
+.container{
+    display:flex;
+}
+
+nav{
+    width:260px;
+    background:linear-gradient(180deg,#1e3c72,#2a5298);
+    padding:20px;
+    position:sticky;
+    top:0;
+    height:100vh;
+}
+
+nav a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:linear-gradient(90deg,#4facfe,#00f2fe);
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:12px;
+    margin-bottom:12px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+nav a:nth-child(2){background:linear-gradient(90deg,#43e97b,#38f9d7);} 
+nav a:nth-child(3){background:linear-gradient(90deg,#667eea,#764ba2);} 
+nav a:nth-child(4){background:linear-gradient(90deg,#f7971e,#ffd200);} 
+nav a:nth-child(5){background:linear-gradient(90deg,#f953c6,#b91d73);} 
+nav a:nth-child(6){background:linear-gradient(90deg,#36d1dc,#5b86e5);} 
+nav a:nth-child(7){background:linear-gradient(90deg,#11998e,#38ef7d);} 
+nav a:nth-child(8){background:linear-gradient(90deg,#396afc,#2948ff);} 
+
+nav a:hover{
+    transform:scale(1.05);
+}
+
+main{
+    flex:1;
+    padding:30px;
+}
+
+section{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:25px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    opacity:0;
+    transform:translateY(30px);
+    animation:fadeIn 0.8s forwards;
+}
+
+section:nth-child(2){animation-delay:0.2s}
+section:nth-child(3){animation-delay:0.4s}
+section:nth-child(4){animation-delay:0.6s}
+section:nth-child(5){animation-delay:0.8s}
+section:nth-child(6){animation-delay:1s}
+section:nth-child(7){animation-delay:1.2s}
+section:nth-child(8){animation-delay:1.4s}
+
+@keyframes fadeIn{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+img{
+    width:100%;
+    max-width:600px;
+    border-radius:12px;
+    margin-top:10px;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+img:hover{
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>Manual Técnico</h1>
+<h2>Para el uso de Tally Prime</h2>
+</header>
+
+<div class="container">
+
+<nav>
+<a href="#instalacion">📥 Instalación</a>
+<a href="#configuracion">⚙️ Configuración</a>
+<a href="#interfaz">🖥️ Interfaz</a>
+<a href="#masters">📊 Masters</a>
+<a href="#transacciones">💰 Transacciones</a>
+<a href="#reportes">📈 Reportes</a>
+<a href="#seguridad">🔐 Seguridad</a>
+<a href="#backup">💾 Backup</a>
+</nav>
+
+<main>
+
+<section id="instalacion">
+<h2>1. Instalación</h2>
+<p>Proceso de instalación del sistema desde el archivo ejecutable hasta completar correctamente la instalación.</p>
+<img src="img/proceso de instalacion.png">
+<img src="img/Pantalla final de instalación completada.png">
+</section>
+
+<section id="configuracion">
+<h2>2. Configuración Inicial</h2>
+<p>Creación de la empresa y configuración básica del entorno de trabajo en el sistema.</p>
+<img src="img/Creación de una empresa.png">
+<img src="img/Pantalla de bienvenida.png">
+</section>
+
+<section id="interfaz">
+<h2>3. Interfaz del Sistema</h2>
+<p>Visualización del menú principal del sistema (Gateway of Tally).</p>
+<img src="img/Menú principal.png">
+</section>
+
+<section id="masters">
+<h2>4. Creación de Datos (Masters)</h2>
+<p>Configuración de cuentas, módulos y estructura base del sistema.</p>
+<img src="img/creacion de cuentas1.png">
+<img src="img/creacion de cuentas2.png">
+<img src="img/creacion de modulos.png">
+</section>
+
+<section id="transacciones">
+<h2>5. Registro de Transacciones</h2>
+<p>Ingreso de ventas y operaciones comerciales dentro del sistema.</p>
+<img src="img/registro de ventas.png">
+</section>
+
+<section id="reportes">
+<h2>6. Reportes</h2>
+<p>Consulta de reportes financieros como balance general y estado de resultados.</p>
+<img src="img/balance general1.png">
+<img src="img/estados de resultado1.png">
+</section>
+
+<section id="seguridad">
+<h2>7. Seguridad</h2>
+<p>Creación de usuarios y control de acceso al sistema.</p>
+<img src="img/creacion de usuario1.png">
+</section>
+
+<section id="backup">
+<h2>8. Backup</h2>
+<p>Generación de copias de seguridad para proteger la información.</p>
+<img src="img/backup1.png">
+<img src="img/backup2.png">
+</section>
+
+</main>
+</div>
+
+</body>
+</html>
